@@ -210,10 +210,6 @@
                 padding: 15px;
             }
             
-            .card-body.active {
-            padding: 0px 0px; /* Increased padding */
-        }
-            
             .rank {
                 font-size: 22px;
                 min-width: 30px;
